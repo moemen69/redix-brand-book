@@ -1,0 +1,1221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Redix Digital Solutions — Brand Book</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --r-black: #0A0A0A;
+    --r-violet: #47034E;
+    --r-purple: #5D0565;
+    --r-eminence: #7E3285;
+    --r-purpureus: #9F5EA5;
+    --r-lavender: #E0B6E4;
+    --r-magenta: #CC00CC;
+    --r-white: #FFFFFF;
+    --r-off-white: #F8F4F9;
+    --r-gray-100: #F2EDF3;
+    --r-gray-200: #E4D9E6;
+    --r-gray-500: #8A7A8B;
+    --r-gray-800: #2A1A2B;
+  }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    background: var(--r-white);
+    color: var(--r-black);
+    line-height: 1.6;
+  }
+
+  /* ── COVER ── */
+  .cover {
+    height: 100vh;
+    min-height: 700px;
+    background: var(--r-black);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .cover::before {
+    content: '';
+    position: absolute;
+    width: 700px; height: 700px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(94,5,101,0.55) 0%, transparent 70%);
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+  }
+
+  .cover-logo {
+    width: 180px;
+    margin-bottom: 2rem;
+    position: relative;
+    z-index: 1;
+  }
+
+  .cover-title {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 13px;
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    color: var(--r-purpureus);
+    margin-bottom: 0.5rem;
+    position: relative;
+    z-index: 1;
+  }
+
+  .cover-name {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 56px;
+    font-weight: 700;
+    color: var(--r-white);
+    line-height: 1;
+    letter-spacing: -0.02em;
+    position: relative;
+    z-index: 1;
+  }
+
+  .cover-name span {
+    background: linear-gradient(135deg, var(--r-magenta), var(--r-purpureus));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .cover-sub {
+    font-size: 14px;
+    color: var(--r-gray-500);
+    margin-top: 1rem;
+    letter-spacing: 0.08em;
+    position: relative;
+    z-index: 1;
+  }
+
+  .cover-year {
+    position: absolute;
+    bottom: 2.5rem;
+    right: 2.5rem;
+    font-size: 11px;
+    color: var(--r-gray-500);
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+  }
+
+  /* ── SECTIONS ── */
+  .section {
+    padding: 80px 60px;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .section-full {
+    padding: 80px 60px;
+  }
+
+  .section-label {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--r-purpureus);
+    margin-bottom: 0.75rem;
+  }
+
+  .section-title {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 40px;
+    font-weight: 700;
+    color: var(--r-black);
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    margin-bottom: 1rem;
+  }
+
+  .section-desc {
+    font-size: 16px;
+    color: var(--r-gray-500);
+    max-width: 560px;
+    line-height: 1.75;
+    margin-bottom: 3rem;
+  }
+
+  .divider {
+    height: 1px;
+    background: var(--r-gray-200);
+    margin: 0 60px;
+  }
+
+  /* ── BRAND STORY ── */
+  .story-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 24px;
+    margin-top: 2rem;
+  }
+
+  .story-card {
+    background: var(--r-off-white);
+    border-radius: 16px;
+    padding: 2rem;
+    border-left: 4px solid var(--r-purple);
+  }
+
+  .story-card h3 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--r-purple);
+    margin-bottom: 0.75rem;
+  }
+
+  .story-card p {
+    font-size: 14px;
+    line-height: 1.75;
+    color: #444;
+  }
+
+  /* ── LOGO ── */
+  .logo-section {
+    background: var(--r-black);
+    padding: 80px 60px;
+  }
+
+  .logo-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2px;
+    margin-top: 3rem;
+    max-width: 1100px;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 16px;
+    overflow: hidden;
+  }
+
+  .logo-variant {
+    padding: 60px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+  }
+
+  .logo-variant.dark { background: #0A0A0A; }
+  .logo-variant.purple-bg { background: var(--r-purple); }
+  .logo-variant.light { background: var(--r-white); }
+  .logo-variant.gray { background: var(--r-gray-100); }
+
+  .logo-variant img { width: 140px; }
+
+  .logo-label {
+    font-size: 11px;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+  }
+
+  .logo-label.light-text { color: var(--r-gray-500); }
+  .logo-label.white-text { color: rgba(255,255,255,0.5); }
+
+  .logo-rules {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    margin-top: 3rem;
+    max-width: 1100px;
+    margin: 3rem auto 0;
+  }
+
+  .logo-rule {
+    background: rgba(255,255,255,0.04);
+    border-radius: 12px;
+    padding: 1.5rem;
+    border: 1px solid rgba(255,255,255,0.06);
+  }
+
+  .logo-rule h4 {
+    font-size: 13px;
+    font-weight: 600;
+    color: rgba(255,255,255,0.8);
+    margin-bottom: 0.5rem;
+  }
+
+  .logo-rule p {
+    font-size: 13px;
+    color: rgba(255,255,255,0.4);
+    line-height: 1.6;
+  }
+
+  /* ── COLORS ── */
+  .color-palette {
+    margin-top: 2rem;
+  }
+
+  .color-primary {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 16px;
+    margin-bottom: 2rem;
+  }
+
+  .color-swatch {
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+  }
+
+  .swatch-color {
+    height: 120px;
+  }
+
+  .swatch-info {
+    padding: 1rem;
+    background: var(--r-off-white);
+  }
+
+  .swatch-name {
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--r-gray-800);
+    margin-bottom: 0.25rem;
+  }
+
+  .swatch-hex {
+    font-family: 'Space Grotesk', monospace;
+    font-size: 13px;
+    color: var(--r-gray-500);
+  }
+
+  .swatch-role {
+    font-size: 11px;
+    color: var(--r-gray-500);
+    margin-top: 0.25rem;
+  }
+
+  .color-support {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+  }
+
+  .support-swatch {
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 1px 6px rgba(0,0,0,0.06);
+  }
+
+  .support-swatch .swatch-color { height: 80px; }
+
+  /* ── TYPOGRAPHY ── */
+  .type-showcase {
+    margin-top: 2rem;
+  }
+
+  .type-block {
+    border-top: 1px solid var(--r-gray-200);
+    padding: 2rem 0;
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    gap: 2rem;
+    align-items: center;
+  }
+
+  .type-meta {
+    font-size: 12px;
+    color: var(--r-gray-500);
+    line-height: 1.8;
+  }
+
+  .type-meta strong {
+    display: block;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--r-purpureus);
+    margin-bottom: 0.5rem;
+  }
+
+  .type-display {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 72px;
+    font-weight: 700;
+    color: var(--r-black);
+    line-height: 1;
+    letter-spacing: -0.03em;
+  }
+
+  .type-h1 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 48px;
+    font-weight: 700;
+    color: var(--r-black);
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+  }
+
+  .type-h2 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 32px;
+    font-weight: 600;
+    color: var(--r-black);
+    line-height: 1.2;
+  }
+
+  .type-body {
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    color: #333;
+    line-height: 1.75;
+  }
+
+  .type-caption {
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    color: var(--r-gray-500);
+    letter-spacing: 0.02em;
+  }
+
+  .type-label {
+    font-family: 'Inter', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--r-purpureus);
+  }
+
+  /* ── SERVICES ── */
+  .services-section {
+    background: var(--r-black);
+    padding: 80px 60px;
+  }
+
+  .services-title {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 40px;
+    font-weight: 700;
+    color: var(--r-white);
+    margin-bottom: 0.5rem;
+    max-width: 1100px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .services-desc {
+    color: rgba(255,255,255,0.45);
+    font-size: 15px;
+    max-width: 1100px;
+    margin: 0 auto 3rem;
+  }
+
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .service-card {
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(255,255,255,0.06);
+    border-radius: 16px;
+    padding: 2rem;
+    transition: border-color 0.2s;
+  }
+
+  .service-icon {
+    width: 44px;
+    height: 44px;
+    background: linear-gradient(135deg, var(--r-purple), var(--r-magenta));
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1.25rem;
+  }
+
+  .service-icon svg { width: 22px; height: 22px; stroke: white; fill: none; stroke-width: 1.8; }
+
+  .service-card h3 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 17px;
+    font-weight: 600;
+    color: var(--r-white);
+    margin-bottom: 0.5rem;
+  }
+
+  .service-card p {
+    font-size: 13px;
+    color: rgba(255,255,255,0.45);
+    line-height: 1.7;
+  }
+
+  /* ── VOICE ── */
+  .voice-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    margin-top: 2rem;
+  }
+
+  .voice-card {
+    border-radius: 14px;
+    padding: 2rem;
+  }
+
+  .voice-card.do-card {
+    background: #F0FBF4;
+    border: 1px solid #C3EDD0;
+  }
+
+  .voice-card.dont-card {
+    background: #FDF0F0;
+    border: 1px solid #F5C4C4;
+  }
+
+  .voice-card h3 {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    margin-bottom: 1.25rem;
+  }
+
+  .do-card h3 { color: #1A7A3A; }
+  .dont-card h3 { color: #A32020; }
+
+  .voice-item {
+    font-size: 14px;
+    line-height: 1.6;
+    padding: 0.75rem 0;
+    border-bottom: 1px solid rgba(0,0,0,0.06);
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+  }
+
+  .voice-item:last-child { border-bottom: none; }
+
+  .voice-item::before {
+    font-size: 16px;
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+
+  .do-card .voice-item::before { content: '✓'; color: #1A7A3A; font-weight: 700; }
+  .dont-card .voice-item::before { content: '✗'; color: #A32020; font-weight: 700; }
+
+  /* ── TEMPLATES ── */
+  .templates-section {
+    background: var(--r-off-white);
+    padding: 80px 60px;
+  }
+
+  .template-examples {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    margin-top: 2rem;
+    max-width: 1100px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .template-post {
+    background: var(--r-white);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 2px 16px rgba(0,0,0,0.07);
+  }
+
+  .post-header {
+    background: linear-gradient(135deg, var(--r-violet), var(--r-magenta));
+    padding: 2rem;
+    color: white;
+  }
+
+  .post-tag {
+    display: inline-block;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    background: rgba(255,255,255,0.2);
+    padding: 4px 10px;
+    border-radius: 4px;
+    margin-bottom: 1rem;
+  }
+
+  .post-headline {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1.2;
+  }
+
+  .post-body {
+    padding: 1.5rem 2rem;
+  }
+
+  .post-body p {
+    font-size: 13px;
+    color: #555;
+    line-height: 1.7;
+    margin-bottom: 1rem;
+  }
+
+  .post-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 2rem;
+    border-top: 1px solid var(--r-gray-200);
+    font-size: 11px;
+    color: var(--r-gray-500);
+  }
+
+  .post-cta {
+    background: var(--r-purple);
+    color: white;
+    border: none;
+    padding: 6px 14px;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  /* ── SPACING ── */
+  .spacing-section {
+    margin-top: 2rem;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 16px;
+    align-items: flex-end;
+  }
+
+  .spacing-block {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  .spacing-bar {
+    width: 100%;
+    background: linear-gradient(180deg, var(--r-lavender), var(--r-purpureus));
+    border-radius: 4px;
+  }
+
+  .spacing-label {
+    font-size: 11px;
+    color: var(--r-gray-500);
+    text-align: center;
+  }
+
+  .spacing-value {
+    font-family: 'Space Grotesk', monospace;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--r-purple);
+  }
+
+  /* ── FOOTER ── */
+  .brand-footer {
+    background: var(--r-black);
+    padding: 60px;
+    text-align: center;
+  }
+
+  .brand-footer img { width: 80px; margin-bottom: 1.5rem; opacity: 0.8; }
+
+  .brand-footer p {
+    font-size: 13px;
+    color: rgba(255,255,255,0.3);
+    letter-spacing: 0.1em;
+  }
+
+  .brand-footer strong {
+    color: var(--r-purpureus);
+    font-weight: 500;
+  }
+
+  /* ── NAV DOTS (print-only) ── */
+  @media print {
+    .cover { page-break-after: always; }
+    .section { page-break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ══ COVER ══ -->
+<section class="cover">
+  <p class="cover-title">Brand Identity Guidelines</p>
+  <svg class="cover-logo" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#5D0565"/>
+        <stop offset="100%" stop-color="#CC00CC"/>
+      </linearGradient>
+    </defs>
+    <!-- Stylized R shape inspired by logo -->
+    <path d="M40 160 L40 40 L120 40 Q160 40 160 80 Q160 110 130 118 L165 160 L135 160 L103 122 L70 122 L70 160 Z" stroke="url(#logoGrad)" stroke-width="6" fill="none" stroke-linejoin="round"/>
+    <path d="M70 40 L70 100 L115 100 Q140 100 140 70 Q140 40 115 40" stroke="url(#logoGrad)" stroke-width="6" fill="none"/>
+    <path d="M135 118 Q150 130 155 155" stroke="url(#logoGrad)" stroke-width="5" fill="none" stroke-linecap="round"/>
+  </svg>
+  <h1 class="cover-name">REDIX <span>DIGITAL</span></h1>
+  <p class="cover-sub">SOLUTIONS — BRAND BOOK 2025</p>
+  <p class="cover-year">Confidential · For Internal Use</p>
+</section>
+
+<!-- ══ TOC ══ -->
+<section class="section" style="padding-bottom: 40px;">
+  <p class="section-label">Contents</p>
+  <h2 class="section-title">Inside This Book</h2>
+  <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 2rem;">
+    <div style="padding: 1.25rem 1.5rem; background: var(--r-off-white); border-radius: 10px; border-left: 3px solid var(--r-purple);">
+      <p style="font-size: 11px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--r-purpureus); margin-bottom: 0.4rem;">01</p>
+      <p style="font-size: 15px; font-weight: 600; color: var(--r-black);">Brand Story</p>
+      <p style="font-size: 12px; color: var(--r-gray-500); margin-top: 0.25rem;">Mission, Vision & Values</p>
+    </div>
+    <div style="padding: 1.25rem 1.5rem; background: var(--r-off-white); border-radius: 10px; border-left: 3px solid var(--r-purple);">
+      <p style="font-size: 11px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--r-purpureus); margin-bottom: 0.4rem;">02</p>
+      <p style="font-size: 15px; font-weight: 600; color: var(--r-black);">Logo</p>
+      <p style="font-size: 12px; color: var(--r-gray-500); margin-top: 0.25rem;">Usage, Clearspace & Variants</p>
+    </div>
+    <div style="padding: 1.25rem 1.5rem; background: var(--r-off-white); border-radius: 10px; border-left: 3px solid var(--r-purple);">
+      <p style="font-size: 11px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--r-purpureus); margin-bottom: 0.4rem;">03</p>
+      <p style="font-size: 15px; font-weight: 600; color: var(--r-black);">Color Palette</p>
+      <p style="font-size: 12px; color: var(--r-gray-500); margin-top: 0.25rem;">Primary & Supporting Colors</p>
+    </div>
+    <div style="padding: 1.25rem 1.5rem; background: var(--r-off-white); border-radius: 10px; border-left: 3px solid var(--r-purple);">
+      <p style="font-size: 11px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--r-purpureus); margin-bottom: 0.4rem;">04</p>
+      <p style="font-size: 15px; font-weight: 600; color: var(--r-black);">Typography</p>
+      <p style="font-size: 12px; color: var(--r-gray-500); margin-top: 0.25rem;">Type Scale & Hierarchy</p>
+    </div>
+    <div style="padding: 1.25rem 1.5rem; background: var(--r-off-white); border-radius: 10px; border-left: 3px solid var(--r-purple);">
+      <p style="font-size: 11px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--r-purpureus); margin-bottom: 0.4rem;">05</p>
+      <p style="font-size: 15px; font-weight: 600; color: var(--r-black);">Services</p>
+      <p style="font-size: 12px; color: var(--r-gray-500); margin-top: 0.25rem;">Offering & Positioning</p>
+    </div>
+    <div style="padding: 1.25rem 1.5rem; background: var(--r-off-white); border-radius: 10px; border-left: 3px solid var(--r-purple);">
+      <p style="font-size: 11px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--r-purpureus); margin-bottom: 0.4rem;">06</p>
+      <p style="font-size: 15px; font-weight: 600; color: var(--r-black);">Voice & Templates</p>
+      <p style="font-size: 12px; color: var(--r-gray-500); margin-top: 0.25rem;">Tone, Copy & Social Posts</p>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══ 01 BRAND STORY ══ -->
+<section class="section">
+  <p class="section-label">01 — Brand Story</p>
+  <h2 class="section-title">Who We Are</h2>
+  <p class="section-desc">Redix Digital Solutions is a full-service creative and marketing agency built to help brands grow fearlessly in the digital age.</p>
+
+  <div class="story-grid">
+    <div class="story-card">
+      <h3>Mission</h3>
+      <p>To deliver bold, results-driven digital solutions that empower businesses to connect with their audiences, grow their presence, and achieve measurable impact.</p>
+    </div>
+    <div class="story-card">
+      <h3>Vision</h3>
+      <p>To be the most trusted creative partner for ambitious brands across the region — where strategy meets craft and every pixel serves a purpose.</p>
+    </div>
+    <div class="story-card">
+      <h3>Positioning</h3>
+      <p>We sit at the intersection of technology and creativity. We're not just a service provider — we're a strategic growth partner that thinks, makes, and measures.</p>
+    </div>
+  </div>
+
+  <div style="margin-top: 2.5rem; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px;">
+    <div style="text-align: center; padding: 2rem 1rem; background: var(--r-black); border-radius: 14px;">
+      <p style="font-family: 'Space Grotesk', sans-serif; font-size: 42px; font-weight: 700; background: linear-gradient(135deg, #CC00CC, #9F5EA5); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">Bold</p>
+      <p style="font-size: 12px; color: rgba(255,255,255,0.4); margin-top: 0.25rem;">We don't play it safe</p>
+    </div>
+    <div style="text-align: center; padding: 2rem 1rem; background: var(--r-black); border-radius: 14px;">
+      <p style="font-family: 'Space Grotesk', sans-serif; font-size: 42px; font-weight: 700; background: linear-gradient(135deg, #CC00CC, #9F5EA5); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">Sharp</p>
+      <p style="font-size: 12px; color: rgba(255,255,255,0.4); margin-top: 0.25rem;">Strategy before tactics</p>
+    </div>
+    <div style="text-align: center; padding: 2rem 1rem; background: var(--r-black); border-radius: 14px;">
+      <p style="font-family: 'Space Grotesk', sans-serif; font-size: 42px; font-weight: 700; background: linear-gradient(135deg, #CC00CC, #9F5EA5); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">Real</p>
+      <p style="font-size: 12px; color: rgba(255,255,255,0.4); margin-top: 0.25rem;">Honest, measurable results</p>
+    </div>
+    <div style="text-align: center; padding: 2rem 1rem; background: var(--r-black); border-radius: 14px;">
+      <p style="font-family: 'Space Grotesk', sans-serif; font-size: 42px; font-weight: 700; background: linear-gradient(135deg, #CC00CC, #9F5EA5); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">Fast</p>
+      <p style="font-size: 12px; color: rgba(255,255,255,0.4); margin-top: 0.25rem;">Agile, no-friction delivery</p>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══ 02 LOGO ══ -->
+<div class="logo-section">
+  <div style="max-width: 1100px; margin: 0 auto;">
+    <p class="section-label" style="color: var(--r-purpureus);">02 — Logo</p>
+    <h2 class="section-title" style="color: var(--r-white);">Our Mark</h2>
+    <p style="font-size: 15px; color: rgba(255,255,255,0.45); max-width: 560px; line-height: 1.75; margin-bottom: 3rem;">The Redix mark combines a stylized letter R with the silhouette of a running fox — representing agility, intelligence, and forward momentum.</p>
+  </div>
+
+  <div class="logo-grid">
+    <div class="logo-variant dark">
+      <img src="https://i.imgur.com/placeholder.png" alt="Logo on dark" style="width:140px; height:140px; display:flex; align-items:center; justify-content:center;">
+      <!-- SVG Placeholder -->
+      <svg width="140" height="140" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs><linearGradient id="lg1" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#5D0565"/><stop offset="100%" stop-color="#CC00CC"/></linearGradient></defs>
+        <path d="M35 165 L35 35 L120 35 Q165 35 165 78 Q165 112 132 120 L170 165 L138 165 L100 118 L65 118 L65 165 Z" stroke="url(#lg1)" stroke-width="7" fill="none" stroke-linejoin="round"/>
+        <path d="M65 35 L65 98 L115 98 Q145 98 145 66 Q145 35 115 35" stroke="url(#lg1)" stroke-width="7" fill="none"/>
+      </svg>
+      <p class="logo-label white-text">Primary — Dark Background</p>
+    </div>
+    <div class="logo-variant light">
+      <svg width="140" height="140" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs><linearGradient id="lg2" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#5D0565"/><stop offset="100%" stop-color="#CC00CC"/></linearGradient></defs>
+        <path d="M35 165 L35 35 L120 35 Q165 35 165 78 Q165 112 132 120 L170 165 L138 165 L100 118 L65 118 L65 165 Z" stroke="url(#lg2)" stroke-width="7" fill="none" stroke-linejoin="round"/>
+        <path d="M65 35 L65 98 L115 98 Q145 98 145 66 Q145 35 115 35" stroke="url(#lg2)" stroke-width="7" fill="none"/>
+      </svg>
+      <p class="logo-label light-text">Secondary — Light Background</p>
+    </div>
+    <div class="logo-variant purple-bg">
+      <svg width="140" height="140" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M35 165 L35 35 L120 35 Q165 35 165 78 Q165 112 132 120 L170 165 L138 165 L100 118 L65 118 L65 165 Z" stroke="white" stroke-width="7" fill="none" stroke-linejoin="round"/>
+        <path d="M65 35 L65 98 L115 98 Q145 98 145 66 Q145 35 115 35" stroke="white" stroke-width="7" fill="none"/>
+      </svg>
+      <p class="logo-label white-text">Inverted — Brand Color BG</p>
+    </div>
+    <div class="logo-variant gray">
+      <svg width="140" height="140" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs><linearGradient id="lg4" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#47034E"/><stop offset="100%" stop-color="#7E3285"/></linearGradient></defs>
+        <path d="M35 165 L35 35 L120 35 Q165 35 165 78 Q165 112 132 120 L170 165 L138 165 L100 118 L65 118 L65 165 Z" stroke="url(#lg4)" stroke-width="7" fill="none" stroke-linejoin="round"/>
+        <path d="M65 35 L65 98 L115 98 Q145 98 145 66 Q145 35 115 35" stroke="url(#lg4)" stroke-width="7" fill="none"/>
+      </svg>
+      <p class="logo-label light-text">Monochrome — Gray Background</p>
+    </div>
+  </div>
+
+  <div class="logo-rules">
+    <div class="logo-rule">
+      <h4>✓ Minimum Size</h4>
+      <p>Never display the logo smaller than 32px in height for digital, or 10mm for print. Below this, legibility is lost.</p>
+    </div>
+    <div class="logo-rule">
+      <h4>✓ Clear Space</h4>
+      <p>Maintain a clear zone equal to the height of the "R" letterform on all sides of the logo at all times.</p>
+    </div>
+    <div class="logo-rule">
+      <h4>✗ Do Not Distort</h4>
+      <p>Never stretch, squash, rotate, or skew the logo. Always scale proportionally from a corner handle.</p>
+    </div>
+    <div class="logo-rule">
+      <h4>✗ Do Not Recolor</h4>
+      <p>Only use the approved color variants shown above. Never apply drop shadows, outlines, or effects to the mark.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ══ 03 COLORS ══ -->
+<section class="section">
+  <p class="section-label">03 — Color</p>
+  <h2 class="section-title">Color Palette</h2>
+  <p class="section-desc">Our palette is rooted in depth and ambition — deep violets that command attention, and magenta highlights that pulse with energy.</p>
+
+  <div class="color-palette">
+    <p style="font-size: 12px; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; color: var(--r-gray-500); margin-bottom: 1rem;">Primary Palette</p>
+    <div class="color-primary">
+      <div class="color-swatch">
+        <div class="swatch-color" style="background: #0A0A0A;"></div>
+        <div class="swatch-info">
+          <p class="swatch-name">Redix Black</p>
+          <p class="swatch-hex">#0A0A0A</p>
+          <p class="swatch-role">Backgrounds, text</p>
+        </div>
+      </div>
+      <div class="color-swatch">
+        <div class="swatch-color" style="background: #47034E;"></div>
+        <div class="swatch-info">
+          <p class="swatch-name">Russian Violet</p>
+          <p class="swatch-hex">#47034E</p>
+          <p class="swatch-role">Deep anchor</p>
+        </div>
+      </div>
+      <div class="color-swatch">
+        <div class="swatch-color" style="background: #5D0565;"></div>
+        <div class="swatch-info">
+          <p class="swatch-name">Redix Purple</p>
+          <p class="swatch-hex">#5D0565</p>
+          <p class="swatch-role">Primary brand color</p>
+        </div>
+      </div>
+      <div class="color-swatch">
+        <div class="swatch-color" style="background: #CC00CC;"></div>
+        <div class="swatch-info">
+          <p class="swatch-name">Redix Magenta</p>
+          <p class="swatch-hex">#CC00CC</p>
+          <p class="swatch-role">Accent, highlights</p>
+        </div>
+      </div>
+      <div class="color-swatch">
+        <div class="swatch-color" style="background: #FFFFFF; border: 1px solid #E4D9E6;"></div>
+        <div class="swatch-info">
+          <p class="swatch-name">Pure White</p>
+          <p class="swatch-hex">#FFFFFF</p>
+          <p class="swatch-role">Light backgrounds</p>
+        </div>
+      </div>
+    </div>
+
+    <p style="font-size: 12px; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; color: var(--r-gray-500); margin-bottom: 1rem; margin-top: 2rem;">Supporting Palette</p>
+    <div class="color-support">
+      <div class="support-swatch">
+        <div class="swatch-color" style="background: #7E3285;"></div>
+        <div class="swatch-info">
+          <p class="swatch-name">Eminence</p>
+          <p class="swatch-hex">#7E3285</p>
+          <p class="swatch-role">Mid tones</p>
+        </div>
+      </div>
+      <div class="support-swatch">
+        <div class="swatch-color" style="background: #9F5EA5;"></div>
+        <div class="swatch-info">
+          <p class="swatch-name">Purpureus</p>
+          <p class="swatch-hex">#9F5EA5</p>
+          <p class="swatch-role">Labels, icons</p>
+        </div>
+      </div>
+      <div class="support-swatch">
+        <div class="swatch-color" style="background: #E0B6E4;"></div>
+        <div class="swatch-info">
+          <p class="swatch-name">Pink Lavender</p>
+          <p class="swatch-hex">#E0B6E4</p>
+          <p class="swatch-role">Soft backgrounds</p>
+        </div>
+      </div>
+      <div class="support-swatch">
+        <div class="swatch-color" style="background: #F8F4F9;"></div>
+        <div class="swatch-info">
+          <p class="swatch-name">Off White</p>
+          <p class="swatch-hex">#F8F4F9</p>
+          <p class="swatch-role">Page tint</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Gradient showcase -->
+    <div style="margin-top: 2rem; border-radius: 14px; overflow: hidden;">
+      <div style="height: 100px; background: linear-gradient(135deg, #47034E 0%, #5D0565 30%, #7E3285 60%, #CC00CC 100%); display: flex; align-items: center; padding: 0 2rem;">
+        <p style="font-family: 'Space Grotesk', sans-serif; font-size: 18px; font-weight: 600; color: white; letter-spacing: 0.02em;">Brand Gradient — #47034E → #CC00CC</p>
+      </div>
+      <div style="background: var(--r-off-white); padding: 1rem 2rem; display: flex; gap: 2rem; font-size: 12px; color: var(--r-gray-500);">
+        <span>Direction: 135° diagonal</span>
+        <span>Use: Hero sections, buttons, icons</span>
+        <span>Avoid: Body text backgrounds</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══ 04 TYPOGRAPHY ══ -->
+<section class="section">
+  <p class="section-label">04 — Typography</p>
+  <h2 class="section-title">Type System</h2>
+  <p class="section-desc">Two typefaces define the Redix voice. Space Grotesk carries the boldness of our headlines. Inter keeps body content sharp and readable.</p>
+
+  <div class="type-showcase">
+
+    <div class="type-block">
+      <div class="type-meta">
+        <strong>Display</strong>
+        Space Grotesk<br>
+        700 Bold<br>
+        72px / 1.0 leading<br>
+        −3% tracking
+      </div>
+      <p class="type-display">We Build Brands.</p>
+    </div>
+
+    <div class="type-block">
+      <div class="type-meta">
+        <strong>Heading 1</strong>
+        Space Grotesk<br>
+        700 Bold<br>
+        48px / 1.1 leading<br>
+        −2% tracking
+      </div>
+      <p class="type-h1">Digital Growth Starts Here</p>
+    </div>
+
+    <div class="type-block">
+      <div class="type-meta">
+        <strong>Heading 2</strong>
+        Space Grotesk<br>
+        600 SemiBold<br>
+        32px / 1.2 leading
+      </div>
+      <p class="type-h2">Our Services Drive Results</p>
+    </div>
+
+    <div class="type-block">
+      <div class="type-meta">
+        <strong>Body</strong>
+        Inter<br>
+        400 Regular<br>
+        16px / 1.75 leading
+      </div>
+      <p class="type-body">We craft digital experiences that connect brands with their audiences. From websites to social campaigns, every solution is built with intention and measured for impact.</p>
+    </div>
+
+    <div class="type-block">
+      <div class="type-meta">
+        <strong>Caption</strong>
+        Inter<br>
+        400 Regular<br>
+        13px / 1.6 leading
+      </div>
+      <p class="type-caption">Redix Digital Solutions · Marketing Agency · Est. 2024</p>
+    </div>
+
+    <div class="type-block">
+      <div class="type-meta">
+        <strong>Label / Tag</strong>
+        Inter<br>
+        600 SemiBold<br>
+        11px / 1.4 leading<br>
+        +30% tracking
+      </div>
+      <p class="type-label">Brand Identity — Web Development — Social Media</p>
+    </div>
+
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══ 05 SERVICES ══ -->
+<div class="services-section">
+  <p class="section-label" style="color: var(--r-purpureus); max-width: 1100px; margin: 0 auto; margin-bottom: 0.75rem;">05 — Services</p>
+  <h2 class="services-title">What We Do</h2>
+  <p class="services-desc">Every service we offer is a lever for growth. We combine creativity, technology, and strategy to move brands forward.</p>
+
+  <div class="services-grid">
+    <div class="service-card">
+      <div class="service-icon">
+        <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 20h8M12 18v2"/></svg>
+      </div>
+      <h3>Web Development</h3>
+      <p>Custom websites and web apps built for performance, conversion, and growth. From landing pages to full platforms.</p>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">
+        <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M17 2H7a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2z"/><path d="M12 18h.01"/></svg>
+      </div>
+      <h3>Social Media Management</h3>
+      <p>Strategy, content creation, scheduling, and community management across all major platforms to grow your audience.</p>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">
+        <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg>
+      </div>
+      <h3>Video Production</h3>
+      <p>End-to-end video services: concept, shooting, and post-production editing that tells your brand story compellingly.</p>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">
+        <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14M4.93 4.93a10 10 0 0 0 0 14.14"/></svg>
+      </div>
+      <h3>Paid Social & Sponsoring</h3>
+      <p>Targeted social media advertising campaigns that maximize ROI, reach the right audience, and convert at scale.</p>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">
+        <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+      </div>
+      <h3>Branding</h3>
+      <p>Full brand identity systems including logo design, color palettes, typography, and guidelines your team can actually use.</p>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">
+        <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
+      </div>
+      <h3>Video Shooting</h3>
+      <p>Professional on-location filming with cinematic-quality equipment, from brand films to social reels and event coverage.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ══ 06 VOICE & TONE ══ -->
+<section class="section">
+  <p class="section-label">06 — Voice & Tone</p>
+  <h2 class="section-title">How We Sound</h2>
+  <p class="section-desc">Redix speaks with confidence, clarity, and a creative edge. We're not corporate, but we're not casual either — we're precise partners.</p>
+
+  <div class="voice-grid">
+    <div class="voice-card do-card">
+      <h3>✓ We Do Say</h3>
+      <div class="voice-item">We build brands that perform — not just look good.</div>
+      <div class="voice-item">Let's talk about what growth looks like for your business.</div>
+      <div class="voice-item">Here's exactly what we delivered and how it moved the needle.</div>
+      <div class="voice-item">Bold ideas. Sharp execution. Real results.</div>
+      <div class="voice-item">Your audience is waiting. Let's not keep them.</div>
+    </div>
+
+    <div class="voice-card dont-card">
+      <h3>✗ We Don't Say</h3>
+      <div class="voice-item">We offer a wide range of synergistic digital marketing solutions.</div>
+      <div class="voice-item">Our team of experts will leverage cutting-edge methodologies.</div>
+      <div class="voice-item">Please feel free to reach out anytime for any of your needs!</div>
+      <div class="voice-item">We are passionate about helping you achieve your goals!!</div>
+      <div class="voice-item">As an industry leader, we pride ourselves on innovation.</div>
+    </div>
+  </div>
+
+  <div style="margin-top: 2rem; padding: 2rem; background: var(--r-black); border-radius: 16px;">
+    <p style="font-size: 11px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--r-purpureus); margin-bottom: 1rem;">Brand Tagline</p>
+    <p style="font-family: 'Space Grotesk', sans-serif; font-size: 32px; font-weight: 700; color: white; line-height: 1.2;">
+      "We don't just market your brand.<br>
+      <span style="background: linear-gradient(135deg, #CC00CC, #9F5EA5); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">We build its future."</span>
+    </p>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══ SOCIAL TEMPLATES ══ -->
+<div class="templates-section">
+  <div style="max-width: 1100px; margin: 0 auto;">
+    <p class="section-label">07 — Social Templates</p>
+    <h2 class="section-title" style="color: var(--r-black);">Post Formats</h2>
+    <p style="font-size: 15px; color: var(--r-gray-500); max-width: 560px; line-height: 1.75; margin-bottom: 3rem;">Consistent social media posts reinforce the Redix identity. Use these templates as a starting point for all platforms.</p>
+  </div>
+
+  <div class="template-examples">
+    <div class="template-post">
+      <div class="post-header">
+        <span class="post-tag">Web Development</span>
+        <p class="post-headline">Your website is your #1 salesperson. Is it doing its job?</p>
+      </div>
+      <div class="post-body">
+        <p>Most websites lose 70% of visitors in the first 3 seconds. Speed, design, and clear messaging aren't nice-to-haves anymore — they're the difference between a lead and a bounce.</p>
+        <p>We build websites that convert. DM us for a free audit.</p>
+      </div>
+      <div class="post-footer">
+        <span>@redixdigital</span>
+        <button class="post-cta">Follow</button>
+      </div>
+    </div>
+
+    <div class="template-post">
+      <div class="post-header" style="background: linear-gradient(135deg, #5D0565, #7E3285);">
+        <span class="post-tag">Branding</span>
+        <p class="post-headline">Brand identity isn't a logo. It's trust built over time.</p>
+      </div>
+      <div class="post-body">
+        <p>Every color, font, and word your brand uses either builds or breaks trust. A consistent identity means your audience knows what to expect — and shows up again and again.</p>
+        <p>Let's build yours the right way. 📩</p>
+      </div>
+      <div class="post-footer">
+        <span>@redixdigital</span>
+        <button class="post-cta">Follow</button>
+      </div>
+    </div>
+  </div>
+
+  <div style="max-width: 1100px; margin: 2rem auto 0; padding: 1.5rem 2rem; background: var(--r-white); border-radius: 14px; border: 1px solid var(--r-gray-200);">
+    <p style="font-size: 12px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--r-purpureus); margin-bottom: 1rem;">Caption Structure</p>
+    <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px;">
+      <div style="background: var(--r-off-white); padding: 1rem; border-radius: 8px; text-align: center;">
+        <p style="font-size: 11px; font-weight: 700; color: var(--r-purple); margin-bottom: 0.3rem;">Hook</p>
+        <p style="font-size: 12px; color: #555;">Bold statement or question (1–2 lines)</p>
+      </div>
+      <div style="background: var(--r-off-white); padding: 1rem; border-radius: 8px; text-align: center;">
+        <p style="font-size: 11px; font-weight: 700; color: var(--r-purple); margin-bottom: 0.3rem;">Value</p>
+        <p style="font-size: 12px; color: #555;">Insight, tip, or problem framing (2–3 lines)</p>
+      </div>
+      <div style="background: var(--r-off-white); padding: 1rem; border-radius: 8px; text-align: center;">
+        <p style="font-size: 11px; font-weight: 700; color: var(--r-purple); margin-bottom: 0.3rem;">CTA</p>
+        <p style="font-size: 12px; color: #555;">One clear action (DM, link, comment)</p>
+      </div>
+      <div style="background: var(--r-off-white); padding: 1rem; border-radius: 8px; text-align: center;">
+        <p style="font-size: 11px; font-weight: 700; color: var(--r-purple); margin-bottom: 0.3rem;">Hashtags</p>
+        <p style="font-size: 12px; color: #555;">5–10 relevant tags (comment or end)</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ SPACING ══ -->
+<section class="section">
+  <p class="section-label">08 — Spacing</p>
+  <h2 class="section-title">Space System</h2>
+  <p class="section-desc">A disciplined spacing scale keeps all Redix layouts feeling consistent, breathable, and professional.</p>
+
+  <div class="spacing-section">
+    <div class="spacing-block">
+      <div class="spacing-bar" style="height: 4px;"></div>
+      <span class="spacing-value">4px</span>
+      <span class="spacing-label">XS<br>Inline gaps</span>
+    </div>
+    <div class="spacing-block">
+      <div class="spacing-bar" style="height: 8px;"></div>
+      <span class="spacing-value">8px</span>
+      <span class="spacing-label">SM<br>Icon margin</span>
+    </div>
+    <div class="spacing-block">
+      <div class="spacing-bar" style="height: 16px;"></div>
+      <span class="spacing-value">16px</span>
+      <span class="spacing-label">MD<br>Card padding</span>
+    </div>
+    <div class="spacing-block">
+      <div class="spacing-bar" style="height: 24px;"></div>
+      <span class="spacing-value">24px</span>
+      <span class="spacing-label">LG<br>Grid gap</span>
+    </div>
+    <div class="spacing-block">
+      <div class="spacing-bar" style="height: 48px;"></div>
+      <span class="spacing-value">48px</span>
+      <span class="spacing-label">XL<br>Section gap</span>
+    </div>
+    <div class="spacing-block">
+      <div class="spacing-bar" style="height: 80px;"></div>
+      <span class="spacing-value">80px</span>
+      <span class="spacing-label">2XL<br>Page sections</span>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FOOTER ══ -->
+<div class="brand-footer">
+  <svg width="60" height="60" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" style="display:block; margin: 0 auto 1.5rem;">
+    <defs><linearGradient id="lgf" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#5D0565"/><stop offset="100%" stop-color="#CC00CC"/></linearGradient></defs>
+    <path d="M35 165 L35 35 L120 35 Q165 35 165 78 Q165 112 132 120 L170 165 L138 165 L100 118 L65 118 L65 165 Z" stroke="url(#lgf)" stroke-width="7" fill="none" stroke-linejoin="round"/>
+    <path d="M65 35 L65 98 L115 98 Q145 98 145 66 Q145 35 115 35" stroke="url(#lgf)" stroke-width="7" fill="none"/>
+  </svg>
+  <p style="font-family: 'Space Grotesk', sans-serif; font-size: 20px; font-weight: 700; color: white; margin-bottom: 0.5rem;">REDIX DIGITAL SOLUTIONS</p>
+  <p style="color: rgba(255,255,255,0.3); font-size: 13px; letter-spacing: 0.1em; margin-bottom: 0.5rem;">Brand Identity Guidelines · Version 1.0 · 2025</p>
+  <p style="color: rgba(255,255,255,0.2); font-size: 12px;">This document is for internal use only. Do not distribute without authorization.<br><strong style="color: var(--r-purpureus);">Questions? Contact the brand team.</strong></p>
+</div>
+
+</body>
+</html>
